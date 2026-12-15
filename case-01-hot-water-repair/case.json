@@ -1,0 +1,84 @@
+{
+  "case": "case-01-hot-water-repair",
+  "summary": "Hot water: no hot water, thermostat and element replaced, re-attended next day",
+  "work_type": "hot_water",
+  "postcode": "4125",
+  "agency_ref": "AG-21",
+  "received_month": "2025-11",
+  "days_to_complete": 4,
+  "request_text": "[TECHNICIAN] to re-attend - no hot water still.\n\nHi Team,\nTenants have advised they have no hot water. Electric system, advised it is not leaking.\nCan you please attend to inspect ASAP and provide quote for repair/replacement (whatever is required).\nPlease contact tenants for access.\nThank you!\n[PROPERTY_MANAGER]\n\nTENANT: [TENANT_1] [PHONE]",
+  "invoice_lines": [
+    {
+      "item": "Thermostat & Element Supply & Install",
+      "qty": 1,
+      "unit_ex_gst": 404.0,
+      "total_inc_gst": 444.4
+    },
+    {
+      "item": "Shark Partner Discount - Single Service",
+      "qty": -1,
+      "unit_ex_gst": 40.4,
+      "total_inc_gst": -44.44
+    }
+  ],
+  "invoice_total_inc_gst": 399.96,
+  "visits": [
+    {
+      "technician": "TECH-05",
+      "minutes_on_site": 87
+    },
+    {
+      "technician": "TECH-04",
+      "minutes_on_site": 76
+    }
+  ],
+  "diary": [
+    {
+      "hours_after_work_order": 30.3,
+      "role": "office",
+      "text": "@[STAFF] thanks, will update the tenant."
+    },
+    {
+      "hours_after_work_order": 30.4,
+      "role": "office",
+      "text": "Calling tenant [TENANT_1] [PHONE]."
+    },
+    {
+      "hours_after_work_order": 30.4,
+      "role": "office",
+      "text": "@[STAFF] Called [TENANT_1], informing needs to wait for a few hours to heat. She will observe from today till tomorrow."
+    },
+    {
+      "hours_after_work_order": 31.4,
+      "role": "office",
+      "text": "PM called to ask if we rebooked the job in. I advised the unit will take a few hours to re-heat and that we have let the tenant know to inform us if it doesn't."
+    },
+    {
+      "hours_after_work_order": 31.8,
+      "role": "technician",
+      "text": "@[STAFF] @[STAFF] just spoke with tenant, hot water is now working, ok to send [the invoice]."
+    },
+    {
+      "hours_after_work_order": 31.8,
+      "role": "office",
+      "text": "@[STAFF] Awesome!"
+    },
+    {
+      "hours_after_work_order": 31.8,
+      "role": "technician",
+      "text": "@[STAFF] please quote mate for pop up basin waste and tag me, ta."
+    },
+    {
+      "hours_after_work_order": 31.9,
+      "role": "system",
+      "text": "Job copied to [FOLLOW_UP_JOB]."
+    }
+  ],
+  "diary_note": "8 most recent of 17 diary entries. Visit 1 replaced thermostat and element; visit 2 the next day re-checked after the tenant still reported no hot water (unit had not finished re-heating). Technician raised a separate quote for a basin waste.",
+  "photos": [
+    "photos/hot_water_switchboard_isolation.jpg",
+    "photos/hot_water_thermostat_live_test.jpg",
+    "photos/hot_water_old_vs_new_thermostat_element.jpg",
+    "photos/hot_water_thermostat_fitted.jpg"
+  ]
+}

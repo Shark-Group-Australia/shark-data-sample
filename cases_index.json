@@ -1,0 +1,22 @@
+[
+  {
+    "case": "case-01-hot-water-repair",
+    "summary": "Hot water: no hot water, thermostat and element replaced, re-attended next day",
+    "photos": 4
+  },
+  {
+    "case": "case-02-stormwater-cctv",
+    "summary": "Stormwater flooding: free quote visit, owner approved a CCTV drain inspection",
+    "photos": 4
+  },
+  {
+    "case": "case-03-dishwasher-replacement",
+    "summary": "Dishwasher: diagnosed, repair costed above replacement, PM approved a new unit",
+    "photos": 3
+  },
+  {
+    "case": "case-04-underground-leak",
+    "summary": "Underground leak: same-day excavation and tee fitting replacement",
+    "photos": 3
+  }
+]

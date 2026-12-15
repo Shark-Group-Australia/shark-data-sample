@@ -1,0 +1,60 @@
+{
+  "case": "case-02-stormwater-cctv",
+  "summary": "Stormwater flooding: free quote visit, owner approved a CCTV drain inspection",
+  "work_type": "blocked_drains",
+  "postcode": "4159",
+  "agency_ref": "AG-04",
+  "received_month": "2025-11",
+  "days_to_complete": 11,
+  "request_text": "Monday 10am onwards.\n\nQuote approved.\n\nFlood.\n\nDescription:\nTenant reported water build-up and flooding due to poor drainage. This occurred after only 30 minutes of rain, raising concerns about the property's ability to handle heavier rainfall, such as during a cyclone or major storm.\n\nCould you please provide a free quote and recommendation for the issue noted?\n\nPlease be advised that this is a new property to both our office and the owner, so we are unsure if this has occurred previously. Your assessment and recommendation would be appreciated.\n\nFor access contact the tenant: [TENANT_1] (m) [PHONE] (e) [EMAIL]",
+  "invoice_lines": [
+    {
+      "item": "CCTV Drain Camera Inspection",
+      "qty": 1,
+      "unit_ex_gst": 303.0,
+      "total_inc_gst": 333.3
+    },
+    {
+      "item": "Shark Partner Discount - Single Service",
+      "qty": -1,
+      "unit_ex_gst": 30.3,
+      "total_inc_gst": -33.33
+    }
+  ],
+  "invoice_total_inc_gst": 299.97,
+  "visits": [
+    {
+      "technician": "TECH-07",
+      "minutes_on_site": 33
+    }
+  ],
+  "diary": [
+    {
+      "hours_after_work_order": 0.0,
+      "role": "office",
+      "text": "@[STAFF] please provide a quote."
+    },
+    {
+      "hours_after_work_order": null,
+      "role": "office",
+      "text": "Called [TENANT_1] - no answer, left a voicemail."
+    },
+    {
+      "hours_after_work_order": null,
+      "role": "office",
+      "text": "[TENANT_1] called back: best to attend Monday 10am onwards, he will be there to point out the specific problem."
+    },
+    {
+      "hours_after_work_order": null,
+      "role": "system",
+      "text": "Job copied to [FOLLOW_UP_JOB] (approved CCTV inspection)."
+    }
+  ],
+  "outcome_note": "Free quote visit first; the owner approved a CCTV drain camera inspection of the stormwater.",
+  "photos": [
+    "photos/stormwater_downpipe_grated_pit.jpg",
+    "photos/stormwater_jetter_hose_in_drain.jpg",
+    "photos/cctv_drain_camera_setup.jpg",
+    "photos/cctv_monitor_inside_pipe.jpg"
+  ]
+}

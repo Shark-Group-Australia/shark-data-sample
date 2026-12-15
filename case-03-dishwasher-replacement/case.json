@@ -1,0 +1,53 @@
+{
+  "case": "case-03-dishwasher-replacement",
+  "summary": "Dishwasher: diagnosed, repair costed above replacement, PM approved a new unit",
+  "work_type": "appliances",
+  "postcode": "4212",
+  "agency_ref": "AG-12",
+  "received_month": "2025-11",
+  "days_to_complete": 10,
+  "request_text": "Monday 7-12.\n\n[PROPERTY_MANAGER] approved quote.\n\nRemove existing dishwasher and replace/install new dishwasher.\n\nDishwasher needs fixing/replacement. There is a mouldy smell, water sits at the bottom and the top sprayer falls off during cycles.\n\nProperty is tenanted. Key with tenant.\n\nTenant information: [TENANT_1] [PHONE] [EMAIL]; [TENANT_2] [PHONE] [EMAIL]\nProperty manager: [PROPERTY_MANAGER] [PHONE] [EMAIL]",
+  "invoice_lines": [
+    {
+      "item": "Esatto Stainless Steel Dishwasher Supply & Install - 2 Year Warranty",
+      "qty": 1,
+      "unit_ex_gst": 745.41,
+      "total_inc_gst": 819.95
+    }
+  ],
+  "invoice_total_inc_gst": 819.95,
+  "visits": [
+    {
+      "technician": "TECH-06",
+      "minutes_on_site": 69
+    }
+  ],
+  "diary": [
+    {
+      "hours_after_work_order": null,
+      "role": "office",
+      "text": "PM advised replacement is preferred: a second fix would cost more than a replacement."
+    },
+    {
+      "hours_after_work_order": null,
+      "role": "system",
+      "text": "AI scheduler messaged the tenant to arrange access."
+    },
+    {
+      "hours_after_work_order": null,
+      "role": "office",
+      "text": "Called [TENANT_1] - left voicemail; called [TENANT_2] - left voicemail."
+    },
+    {
+      "hours_after_work_order": null,
+      "role": "office",
+      "text": "Called [TENANT_1] - no answer, left a voicemail."
+    }
+  ],
+  "outcome_note": "Quoted first (diagnosis visit), quote approved by the property manager 6 days later, installed on the next booking.",
+  "photos": [
+    "photos/dishwasher_before.jpg",
+    "photos/dishwasher_cavity_removed.jpg",
+    "photos/dishwasher_after_install.jpg"
+  ]
+}

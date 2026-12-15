@@ -1,0 +1,43 @@
+{
+  "case": "case-04-underground-leak",
+  "summary": "Underground leak: same-day excavation and tee fitting replacement",
+  "work_type": "leaks",
+  "postcode": "4220",
+  "agency_ref": "AG-13",
+  "received_month": "2025-12",
+  "days_to_complete": 0,
+  "request_text": "PM [PROPERTY_MANAGER] messaged [STAFF] over the weekend - please attend to leaking pipe.\n\n[ADDRESS]\nPM - [PROPERTY_MANAGER] [EMAIL] [PHONE]",
+  "invoice_lines": [
+    {
+      "item": "Excavation and tee fitting replacement",
+      "qty": 1,
+      "unit_ex_gst": 505.91,
+      "total_inc_gst": 556.5
+    },
+    {
+      "item": "Shark Partner Discount - Single Service",
+      "qty": -1,
+      "unit_ex_gst": 50.59,
+      "total_inc_gst": -55.65
+    }
+  ],
+  "invoice_total_inc_gst": 500.85,
+  "visits": [
+    {
+      "technician": "TECH-08",
+      "minutes_on_site": 175
+    }
+  ],
+  "diary": [
+    {
+      "hours_after_work_order": 0.0,
+      "role": "office",
+      "text": "Weekend message from the property manager passed to the office; job raised and booked same day."
+    }
+  ],
+  "photos": [
+    "photos/underground_leak_spraying_tee.jpg",
+    "photos/underground_pipe_exposed.jpg",
+    "photos/underground_tee_replaced.jpg"
+  ]
+}
